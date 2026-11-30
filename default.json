@@ -107,20 +107,12 @@
       "groupSlug": "patch"
     },
     {
-      "description": "Group minor updates for review.",
+      "description": "Group minor updates for review. On 0.x versions a minor bump (0.1 -> 0.2) is a breaking change, so these are never automerged.",
       "matchUpdateTypes": [
         "minor"
       ],
       "groupName": "minor updates",
       "groupSlug": "minor"
-    },
-    {
-      "description": "0.x versions can break on any bump: review them.",
-      "matchCurrentVersion": "/^v?0\\./",
-      "matchUpdateTypes": [
-        "patch"
-      ],
-      "automerge": false
     },
     {
       "description": "Security scanners and supply-chain tooling are reviewed by hand, never automerged.",
