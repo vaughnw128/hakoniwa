@@ -3,7 +3,16 @@
   "description": "Self-hosted Renovate config for the central run in .github/workflows/renovate-autodiscover.yml.",
   "platform": "github",
   "autodiscover": true,
-  "autodiscoverFilter": ["vaughnw128/*"],
+  "autodiscoverFilter": [
+    "vaughnw128/immanent-grove",
+    "vaughnw128/hakoniwa",
+    "vaughnw128/crosstown-traffic",
+    "vaughnw128/discsync",
+    "vaughnw128/discsync-embeddings",
+    "vaughnw128/grove-jobs",
+    "vaughnw128/mc-status-rs",
+    "vaughnw128/sexybabeycord"
+  ],
   "onboarding": true,
   "requireConfig": "required",
   "onboardingConfig": {
