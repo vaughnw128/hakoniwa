@@ -12,7 +12,7 @@ on:
       log-level:
         type: choice
         options: [info, debug]
-        default: info
+        default: debug
 
 concurrency:
   group: renovate
@@ -44,6 +44,7 @@ jobs:
           permission-workflows: write
           permission-checks: read
           permission-statuses: read
+          permission-vulnerability-alerts: read
 
       - name: Run Renovate
         uses: renovatebot/github-action@acdd6bda8b035c99ce59d5675816af2aa65a1774 # v46.3.14
@@ -51,7 +52,7 @@ jobs:
           RENOVATE_CONFIG_FILE: renovate-global.json
           RENOVATE_REPOSITORIES: ${{ inputs.repositories }}
           RENOVATE_AUTODISCOVER: ${{ inputs.repositories == '' && 'true' || 'false' }}
-          LOG_LEVEL: ${{ inputs.log-level || 'info' }}
+          LOG_LEVEL: ${{ inputs.log-level || 'debug' }}
         with:
           token: ${{ steps.app-token.outputs.token }}
           renovate-version: "latest"

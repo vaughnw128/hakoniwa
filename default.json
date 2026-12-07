@@ -10,9 +10,8 @@
     ":disableRateLimiting",
     ":timezone(America/New_York)"
   ],
-  "dependencyDashboard": {
-    "title": "Renovate Dashboard"
-  },
+  "dependencyDashboard": true,
+  "dependencyDashboardTitle": "Renovate Dashboard",
   "labels": [
     "dependencies"
   ],
