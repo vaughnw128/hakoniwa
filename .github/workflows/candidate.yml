@@ -157,7 +157,7 @@ jobs:
       chart_url: ${{ steps.compute.outputs.chart_url }}
     steps:
       - name: Checkout
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ inputs.ref }}
           fetch-depth: 0
@@ -165,7 +165,7 @@ jobs:
           persist-credentials: false
 
       - name: Checkout Hakoniwa scripts
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: vaughnw128/hakoniwa
           ref: main
@@ -479,7 +479,7 @@ jobs:
     if: ${{ always() && inputs.helm-path != '' && ((inputs.skip-container-build && inputs.chart-only) || (needs.container.result == 'success' && (inputs.skip-image-scan || needs.image-scan.result == 'success'))) }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ inputs.ref }}
           persist-credentials: false
