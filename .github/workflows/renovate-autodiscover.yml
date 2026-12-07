@@ -43,7 +43,7 @@ jobs:
           permission-issues: write
           permission-workflows: write
           permission-checks: read
-          permission-statuses: read
+          permission-statuses: write
           permission-vulnerability-alerts: read
 
       - name: Run Renovate
